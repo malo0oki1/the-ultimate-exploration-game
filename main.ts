@@ -252,6 +252,12 @@ controller.up.onEvent(ControllerButtonEvent.Pressed, jump)
 sound_on = 1
 tiles.placeOnRandomTile(unicorn, assets.tile`myTile32`)
 forever(function () {
+    play_bar(131, 330, 392, 523)
+    play_bar(110, 330, 440, 523)
+    play_bar(175, 349, 440, 523)
+    play_bar(196, 294, 392, 494)
+})
+forever(function () {
     scene.setBackgroundImage(img`
         9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
         9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
@@ -498,10 +504,4 @@ forever(function () {
         bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
         `)
     pause(1000)
-})
-forever(function () {
-    play_bar(131, 330, 392, 523)
-    play_bar(110, 330, 440, 523)
-    play_bar(175, 349, 440, 523)
-    play_bar(196, 294, 392, 494)
 })
